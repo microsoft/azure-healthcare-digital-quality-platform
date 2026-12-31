@@ -703,7 +703,7 @@ kubectl get svc -n dq
 
 ## Related Repositories
 
-- [azure-healthcare-digital-quality-cql-sdk](https://github.com/ctava-msft/azure-healthcare-digital-quality-cql-sdk). CQL execution SDK consumed by the orchestrator.
+- [azure-healthcare-digital-quality-cql-sdk](https://github.com/microsoft/azure-healthcare-digital-quality-cql-sdk). CQL execution SDK consumed by the orchestrator.
 
 ---
 
